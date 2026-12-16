@@ -9,4 +9,8 @@ class HomeController extends Controller
     function index() {
 
     }
+
+    function load_data() {
+
+    }
 }
